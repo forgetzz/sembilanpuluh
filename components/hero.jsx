@@ -19,7 +19,7 @@ export default function Hero() {
       <div className="absolute inset-0 bg-black/60"></div>
 
       {/* Text Content */}
-      <div className="relative z-10 flex flex-col justify-center h-full px-6 max-w-7xl mx-auto">
+      <div className="relative z-0 flex flex-col justify-center h-full px-6 w-full mx-auto">
         <h1 className="text-white text-4xl md:text-5xl font-bold max-w-xl">
           Solusi Kreatif & Modern untuk Proyek Anda
         </h1>

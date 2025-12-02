@@ -4,9 +4,9 @@ import Link from "next/link";
 export default function Footer() {
 
     return (
-        <div className="bg-zinc-100">
-            <div className="container lg:grid lg:grid-cols-2 py-14">
-                <div className="grid gap-4 pb-4 text-left lg:pb-0 lg:grid-cols-3">
+        <div className="bg-black">
+            <div className="container lg:grid lg:grid-cols-2 py-14 text-white">
+                <div className="grid gap-4 pb-4 text-left text-white lg:pb-0 lg:grid-cols-3">
                     <div>
                         <h2 className="pb-4 text-xl font-semibold">COMPANY</h2>
                         <div className="flex flex-col ">
@@ -40,19 +40,20 @@ export default function Footer() {
                         <input className="w-full px-4 pr-20 border-2 border-gray-300 rounded-full h-14" type="text" placeholder="Email Address" />
                         <button className="absolute h-10 px-3 text-sm text-white bg-black rounded-full top-2 right-2 hover:border-2 hover:border-black hover:bg-white hover:text-black">Subscribe</button>
                     </div>
-                    <p className="pt-4 text-gray-500">
-                        By subscribing to our newsletter, you agree to receive emails from us. Your personal data will be stored and processed in accordance with our Privacy Policy and you can unsubscribe at any time.
+                    <p className="pt-4 text-white">
+                          Dengan berlangganan newsletter kami, Anda setuju untuk menerima email dari kami. Data pribadi Anda akan disimpan dan diproses sesuai dengan Kebijakan Privasi kami, dan Anda dapat berhenti berlangganan kapan saja.
+
                     </p>
                 </div>
             </div>
 
             {/* Copy Right */}
-            <div className="py-10 bg-zinc-200">
-                <div className="container text-center text-gray-500 lg:justify-between lg:flex">
+            <div className="py-10 bg-black">
+                <div className="container text-center text-white lg:justify-between lg:flex">
                     <div className="pb-4 lg:pb-0">
-                        <p>&copy;2023 DIGIMAX.All rights reserved </p>
+                        <p>&copy;2025 Sembilan Puluh . All rights reserved </p>
                     </div>
-                    <div className="">
+                    <div className="text-white">
                         <Link className="p-4 hover:underline" href="/privacy">Privacy</Link>
                         <Link className="p-4 hover:underline" href="/terms">Terms</Link>
                     </div>

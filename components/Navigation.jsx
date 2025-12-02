@@ -16,7 +16,6 @@ const nav = [
       { href: "/projects/mobile", label: "Media Publikasi" },
       { href: "/projects/mobile", label: "Mitra" },
       { href: "/projects/mobile", label: "Acara" },
-
     ],
   },
 
@@ -29,7 +28,6 @@ const nav = [
       { href: "/gallery/photo", label: "Sembilan Puluh Interior" },
       { href: "/gallery/photo", label: "Sembilan Puluh Interior" },
       { href: "/gallery/photo", label: "Sembilan Puluh Interior" },
-
     ],
   },
 
@@ -58,7 +56,7 @@ export default function Navigation() {
         className={`lg:flex gap-x-6 transition ${
           isOpen
             ? "flex flex-col px-8 py-12 z-50 gap-y-6 fixed inset-y-0 right-0 w-64 bg-black"
-            : "hidden lg:flex"
+            : "hidden lg:flex z-50"
         }`}
       >
         {/* Close Button (Mobile) */}
@@ -70,7 +68,7 @@ export default function Navigation() {
         </button>
 
         {nav.map((item, index) => (
-          <div key={index} className="relative group">
+          <div key={index} className="relative group z-50s">
             {item.children ? (
               <>
                 {/* MAIN */}
@@ -83,18 +81,33 @@ export default function Navigation() {
                 </button>
 
                 {/* DESKTOP DROPDOWN */}
-                <div className="hidden lg:block absolute left-0 top-full mt-3 bg-black border border-gray-800 rounded-lg shadow-lg opacity-0 group-hover:opacity-100 transition pointer-events-none group-hover:pointer-events-auto">
-                  <ul className="flex flex-col p-3 w-40">
-                    {item.children.map((sub, i) => (
-                      <Link
-                        key={i}
-                        href={sub.href}
-                        className="text-white py-2 px-2 rounded hover:bg-white/10"
-                      >
-                        {sub.label}
-                      </Link>
-                    ))}
-                  </ul>
+                <div
+                  className={`
+    hidden lg:block 
+    absolute left-0 top-full 
+    mt-3
+    transition-all duration-300
+    
+    ${
+      openSub === index
+        ? "visible opacity-100 pointer-events-auto"
+        : "invisible opacity-0 pointer-events-none"
+    }
+  `}
+                >
+                  <div className="bg-black border border-gray-800 rounded-lg shadow-lg">
+                    <ul className="flex flex-col p-3 w-40">
+                      {item.children.map((sub, i) => (
+                        <Link
+                          key={i}
+                          href={sub.href}
+                          className="text-white py-2 px-2 rounded hover:bg-white/10"
+                        >
+                          {sub.label}
+                        </Link>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
 
                 {/* MOBILE DROPDOWN (SOLID) */}
@@ -104,11 +117,7 @@ export default function Navigation() {
                   }`}
                 >
                   {item.children.map((sub, i) => (
-                    <Link
-                      key={i}
-                      href={sub.href}
-                      className="text-white py-2"
-                    >
+                    <Link key={i} href={sub.href} className="text-white py-2">
                       {sub.label}
                     </Link>
                   ))}

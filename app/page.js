@@ -7,6 +7,7 @@ import ContactSection from "@/components/ContactSection";
 import Countup from "@/components/Countup";
 
 import Hero from "@/components/hero";
+import Tentang from "@/components/Tentang";
 
 
 import dynamic from "next/dynamic";
@@ -21,6 +22,7 @@ export default function Home() {
      
       <Hero />
       <Countup/>
+      {/* <Tentang/> */}
       {/* <HeroSection /> */}
       <VRViewer />
       {/* <CompanySection /> */}

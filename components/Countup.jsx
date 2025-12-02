@@ -4,7 +4,7 @@ import CountUp from "react-countup";
 
 export default function Countup() {
   const stats = [
-    { label: "Tahun", value: 15, suffix: "+" },
+    { label: "Tahun Pengalaman", value: 15, suffix: "+" },
     { label: "Proyek Terbaru", value: 100, suffix: "+" },
     { label: "Proyek Terselesaikan", value: 1500, suffix: "+" },
     { label: "Kota Terjangkau", value: 10, suffix: "+" },
@@ -12,7 +12,7 @@ export default function Countup() {
 
   return (
     <div className="w-full bg-black py-16">
-      <div className="max-w-6xl mx-auto px-6">
+      <div className="max-w-6xl mx-auto px-6  bg-gray-500/30 p-6 ">
         
         {/* <h2 className="text-white text-3xl md:text-4xl font-bold text-center mb-12">
           Statistik Perusahaan Kami
